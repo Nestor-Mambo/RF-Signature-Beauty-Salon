@@ -1,0 +1,804 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Beauty Design Salon - Experience luxury beauty, hair and nail treatments. Book your appointment today.">
+
+    <title>RF Signature Beauty Salon | Luxury Beauty Experience</title>
+
+    <style>
+        /* GENERAL SETTINGS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #faf8f4;
+            color: #40372f;
+            line-height: 1.6;
+        }
+
+        :root {
+            --gold: #b99a65;
+            --dark: #40372f;
+            --cream: #faf8f4;
+            --beige: #eee6da;
+        }
+
+        /* NAVIGATION */
+        header {
+            background: rgba(250,248,244,0.97);
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #e9e0d4;
+        }
+
+       
+.logo {
+    height: 120px;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 120px;
+    width: auto;
+    max-width: 180px;
+    object-fit: contain;
+    display: block;
+}
+
+
+.brand-name {
+    font-family: "Montserrat", "Segoe UI", sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: #9b7845;
+    text-transform: uppercase;
+    margin-left: 25px;
+    margin-right: auto;
+    white-space: nowrap;
+}
+
+
+        
+nav a {
+    font-family: "Montserrat", "Segoe UI", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #38332d;
+    margin-left: 25px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #b8955b;
+}
+
+
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            min-height: 620px;
+            background:
+                linear-gradient(rgba(35,28,23,0.35), rgba(35,28,23,0.35)),
+                url('https://i.postimg.cc/52Rj5SYK/Salon.jpg')
+                center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        .hero-content {
+            max-width: 750px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(42px, 7vw, 70px);
+            font-weight: normal;
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--gold);
+            color: white;
+            text-decoration: none;
+            padding: 14px 32px;
+            border-radius: 3px;
+            transition: 0.3s;
+            border: 1px solid var(--gold);
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: white;
+        }
+
+        /* GENERAL SECTIONS */
+        section {
+            padding: 85px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title h2 {
+            font-family: Georgia, serif;
+            font-size: 38px;
+            font-weight: normal;
+            color: var(--dark);
+        }
+
+        .section-title p {
+            color: var(--gold);
+            letter-spacing: 2px;
+            font-size: 12px;
+            text-transform: uppercase;
+        }
+
+        /* ABOUT */
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .about img {
+            width: 100%;
+            height: 430px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .about-text h2 {
+            font-family: Georgia, serif;
+            font-size: 38px;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            color: #71665b;
+        }
+
+        /* SERVICES */
+        .services {
+            background: var(--beige);
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .service-card {
+            background: var(--cream);
+            text-align: center;
+            padding: 35px 20px;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        }
+
+        .service-card .symbol {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            font-family: Georgia, serif;
+            font-size: 23px;
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            color: #75695e;
+            font-size: 14px;
+        }
+
+        .price {
+            color: var(--gold);
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        /* GALLERY */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .gallery-grid img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 3px;
+            transition: 0.3s;
+        }
+
+        .gallery-grid img:hover {
+            opacity: 0.8;
+            transform: scale(1.02);
+        }
+
+        /* BOOKING */
+        .booking {
+            background: #e9dfd1;
+            text-align: center;
+        }
+
+        .booking p {
+            max-width: 600px;
+            margin: 0 auto 25px;
+            color: #6d6257;
+        }
+
+        /* CONTACT */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            text-align: center;
+        }
+
+        .contact-card {
+            padding: 25px;
+            background: white;
+            border: 1px solid #eee6da;
+        }
+
+        .contact-card h3 {
+            font-family: Georgia, serif;
+            margin-bottom: 10px;
+        }
+
+        .contact-card a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        footer p {
+            font-size: 13px;
+            margin: 5px;
+        }
+
+        footer .footer-logo {
+            color: #d1b582;
+            font-size: 22px;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        /* WHATSAPP BUTTON */
+        .whatsapp {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #25d366;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            z-index: 1001;
+        }
+
+        /* MOBILE RESPONSIVENESS */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+                font-size: 12px;
+            }
+
+            .about {
+                grid-template-columns: 1fr;
+            }
+
+            .service-grid,
+            .gallery-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                min-height: 500px;
+            }
+
+            section {
+                padding: 60px 6%;
+            }
+
+            .gallery-grid img {
+                height: 280px;
+            }
+        }
+
+        
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.social-btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.instagram {
+    background: #C13584;
+}
+
+.facebook {
+    background: #1877F2;
+}
+
+.tiktok {
+    background: #111111;
+}
+
+.social-btn:hover {
+    transform: translateY(-4px);
+    opacity: 0.9;
+}
+
+
+
+/* Salon Video Gallery */
+
+.video-item {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding-bottom: 18px;
+}
+
+.video-item video {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    object-fit: cover;
+    display: block;
+    background: #000;
+}
+
+.video-item h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 15px 12px 10px;
+    color: #3b332d;
+}
+
+.video-item a {
+    display: inline-block;
+    margin: 0 12px;
+    padding: 10px 18px;
+    background: #9b7845;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.video-item a:hover {
+    background: #765a32;
+    transform: translateY(-2px);
+}
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <div class="logo">
+    <a href="#home">
+        <img src="https://i.postimg.cc/289BQWF9/Whats-App-Image-2026-11-23-at-12-46-02.png" alt="RF Signature Beauty Salon Logo">
+    </a>
+</div>
+    <div class="brand-name">
+    RF Signature Beauty Salon
+</div>    
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Where Beauty and Luxury Co-exist.</h1>
+
+            <p>
+                Discover elegance, confidence and exceptional beauty
+                experiences at RF Signature Beauty Salon.
+            </p>
+
+            <a href="#booking" class="btn">Book Your Appointment</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <img
+            src="https://i.postimg.cc/SR8t64w0/Whats-App-Image-2026-11-23-at-12-40-27.jpg"
+            alt="Beautiful modern salon interior"
+        >
+
+        <div class="about-text">
+            <h2>A Little More About Us</h2>
+
+            <p>
+                Welcome to RF Signature Beauty Salon, where beauty and luxury co-exist
+                 and every client deserves to feel special.
+            </p>
+
+            <p>
+                Our mission is to provide exceptional beauty services
+                in a relaxing, luxurious and welcoming environment.
+            </p>
+
+            <p>
+                Whether you are preparing for a special occasion or
+                simply treating yourself, we are here to make you
+                look and feel your absolute best.
+            </p>
+
+            <a href="#services" class="btn">Explore Our Services</a>
+        </div>
+
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+
+        <div class="section-title">
+            <p>What We Offer</p>
+            <h2>Our Beauty Services</h2>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <div class="symbol">✂</div>
+                <h3>Hair</h3>
+                <p>Professional hair Cuts, styling, treatments and beautiful transformations.</p>
+                <div class="price">From R250</div>
+            </div>
+
+            <div class="service-card">
+                <div class="symbol">💅</div>
+                <h3>Nail Care</h3>
+                <p>Beautiful manicures, pedicures and elegant nail designs.</p>
+                <div class="price">From R150</div>
+            </div>
+
+            <div class="service-card">
+                <div class="symbol">✨</div>
+                <h3>Makeup</h3>
+                <p>COMING SOON!</p>
+            </div>
+
+            <div class="service-card">
+                <div class="symbol">🌸</div>
+                <h3>Facial Treatments</h3>
+                <p>COMING SOON!</p>
+            </div>
+
+            <div class="service-card">
+                <div class="symbol">👁</div>
+                <h3>Lashes & Brows</h3>
+                <p>COMING SOON!</p>
+            </div>
+
+            <div class="service-card">
+                <div class="symbol">🧖</div>
+                <h3>Beauty Treatments</h3>
+                <p>COMING SOON!</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+
+        <div class="section-title">
+            <p>Our Work</p>
+            <h2>Beauty In Every Detail</h2>
+        </div>
+
+        <div class="gallery-grid">
+
+            <img src="https://i.postimg.cc/8czzs1c4/Whats-App-Image-2026-11-23-at-13-20-45.jpg" alt="Elegant nail design">
+
+            <img src="https://i.postimg.cc/T2NRCvp3/Whats-App-Image-2026-11-23-at-13-20-46.jpg" alt="Beautiful hair styling">
+
+            <img src="https://i.postimg.cc/zvyY9334/Whats-App-Image-2026-11-23-at-13-20-46-(1).jpg" alt="Professional makeup">
+
+            <img src="https://i.postimg.cc/44YdC3CC/Whats-App-Image-2026-11-23-at-13-20-46-(2).jpg" alt="Beauty salon styling">
+
+            <img src="https://i.postimg.cc/Qt9rzHBN/Whats-App-Image-2026-11-23-at-13-20-45-(1).jpg" alt="Beauty treatment">
+
+            <img src="https://i.postimg.cc/DzN91nxC/Whats-App-Image-2026-11-23-at-13-20-45-(2).jpg" alt="Beauty inspiration">
+
+            <img src="https://user81777.na.imgto.link/public/20261222/9fb4da390bf78f4f1cb074bc-whatsapp-image-2026-12-22-at-08-43-38.avif" alt="Elegant nail design">
+            
+            <img src="https://user81777.na.imgto.link/public/20261222/7bbc0f702b746dc4bad1781d-whatsapp-image-2026-12-22-at-08-43-37-2.avif" alt="Elegant nail design">
+
+            <img src="https://user81777.na.imgto.link/public/20261222/fdbff57d26d68cdd775b9f1d-whatsapp-image-2026-12-22-at-08-43-37-1.avif" alt="Elegant nail design">
+
+            <img src="https://user81777.na.imgto.link/public/20261222/9634355b33ec102ea5f1c431-whatsapp-image-2026-12-22-at-08-43-37.avif" alt="Beautiful hair styling">
+
+            <img src="https://user81777.na.imgto.link/public/20261222/a26a1bca035c3165b28c985d-whatsapp-image-2026-12-22-at-08-43-36-3.avif" alt="Beauty salon styling">
+
+            <img src="https://user81777.na.imgto.link/public/20261222/3f6c6b5599a49fe9dfde94d8-whatsapp-image-2026-12-22-at-08-43-36-2.avif" alt="Beauty styling">
+
+            <img src="https://user81777.na.imgto.link/public/20261222/648bb0a052c662f02871d4c8-whatsapp-image-2026-12-22-at-08-43-36-1.avif" alt="Beauty styling">
+
+            <img src="https://user81777.na.imgto.link/public/20261222/ffe522deffa2163dc0383ab2-whatsapp-image-2026-12-22-at-08-43-36.avif" alt="Beauty styling">
+
+            <img src="https://user81777.na.imgto.link/public/20261222/8f3a2b08d44353cbe6c7e9d5-whatsapp-image-2026-12-22-at-08-43-35-3.avif" alt="Beauty styling">
+
+            <img src="https://user81777.na.imgto.link/public/20261222/203dea94d6cda91d58b593e9-whatsapp-image-2026-12-22-at-08-43-35-2.avif" alt="Beauty styling">
+
+            <img src="https://user81777.na.imgto.link/public/20261222/3a2f7e890a92cf2f95c5f99e-whatsapp-image-2026-12-22-at-08-43-35-1.avif" alt="Hair cut">
+
+            <img src="https://user81777.na.imgto.link/public/20261222/7e69c9060aaae3625f298471-whatsapp-image-2026-12-22-at-08-43-35.avif" alt="Hair cut">
+
+<!-- Salon Video 1 -->
+<div class="gallery-item video-item">
+    <video controls playsinline preload="metadata">
+        <source src="videos/salon-video2.mp4" type="video/mp4">
+        Your browser does not support this video.
+    </video>
+
+    <h3>Professional Barber</h3>
+
+    <a href="https://www.instagram.com/rfsignaturebeautysalon?lqvp=bmJ6ZTRobDk2NHdo&utm_source=qr"
+       target="_blank"
+       rel="noopener noreferrer">
+        View More on Instagram
+    </a>
+</div>
+
+
+<!-- Salon Video 2 -->
+<div class="gallery-item video-item">
+    <video controls playsinline preload="metadata">
+        <source src="videos/salon-video1.mp4" type="video/mp4">
+        Your browser does not support this video.
+    </video>
+
+    <h3>Professional Hair Stylist</h3>
+
+    <a href="https://www.tiktok.com/@rfsignaturebeautysalon"
+       target="_blank"
+       rel="noopener noreferrer">
+        View More on TikTok
+    </a>
+</div>
+
+
+<!-- Salon Video 3 -->
+<div class="gallery-item video-item">
+    <video controls playsinline preload="metadata">
+        <source src="videos/salon-video3.mp4" type="video/mp4">
+        Your browser does not support this video.
+    </video>
+
+    <h3>Professional Nail Tech</h3>
+
+    <a href="https://www.facebook.com/share/19sVDydmfD/?mibextid=wwXIfr"
+       target="_blank"
+       rel="noopener noreferrer">
+        View More on Facebook
+    </a>
+</div>
+
+
+        </div>
+
+    </section>
+
+    <!-- BOOKING -->
+    <section class="booking" id="booking">
+
+        <div class="section-title">
+            <p>Your Beauty Journey Starts Here</p>
+            <h2>Ready For A Little Pampering?</h2>
+        </div>
+
+        <p>
+            Your next beauty experience is just one message away.
+            Contact us on WhatsApp to enquire about services and
+            arrange your appointment.
+        </p>
+
+        
+<a
+    href="https://wa.me/27748373924?text=Hello%20RF%20Signature%20Beauty%20Salon,%20I%20would%20like%20to%20book%20an%20appointment."
+    class="btn"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+    Book On WhatsApp
+</a>
+
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+
+        <div class="section-title">
+            <p>We Would Love To Hear From You</p>
+            <h2>Get In Touch</h2>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-card">
+                <h3>Location</h3>
+                <p>164 Koelman Road, Ashlea Gardens, Pretoria (0081)</p>
+            </div>
+
+            <div class="contact-card">
+                <h3>Phone</h3>
+                <p>Roger - 074 837 3924</p>
+                <p>Filda - 065 205 8646</p>
+                <p>Guy - 067 095 2182</p>
+            </div>
+
+            <div class="contact-card">
+                <h3>Opening Hours</h3>
+                <p>Monday - Saturday</p>
+                <p>08:00 - 19:30</p>
+                <p>Sundays</p>
+                <p>09:00 - 18:30</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-logo">RF SIGNATURE BEAUTY SALON</div>
+
+        <p>Where Beauty and Luxury co-exist.</p>
+
+        <p>
+            &copy; <span id="year"></span> RF Signature Beauty Salon.
+            All Rights Reserved.
+        </p>
+
+       
+
+<div class="social-links">
+
+    <a href="https://www.instagram.com/rfsignaturebeautysalon?lqvp=bmJ6ZTRobDk2NHdo&utm_source=qr"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="social-btn instagram">
+        Instagram
+    </a>
+
+    <a href="https://www.facebook.com/share/19sVDydmfD/?mibextid=wwXIfr"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="social-btn facebook">
+        Facebook
+    </a>
+
+    <a href="https://www.tiktok.com/@rfsignaturebeautysalon"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="social-btn tiktok">
+        TikTok
+    </a>
+
+</div>
+
+ 
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+   
+<a
+    href="https://wa.me/27748373924?text=Hello%20RF%20Signature%20Beauty%20Salon,%20I%20would%20like%20to%20make%20an%20enquiry."
+    class="whatsapp"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Book with RF Signature Beauty Salon on WhatsApp"
+>
+    WhatsApp
+</a> 
+
+    <script>
+        // Automatically update the copyright year
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
